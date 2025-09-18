@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Product Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>ShopEase</h1>
+    <div class="controls">
+      <input type="text" id="searchBar" placeholder="Search products...">
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="clothing">Clothing</option>
+        <option value="electronics">Electronics</option>
+        <option value="accessories">Accessories</option>
+      </select>
+      <button id="themeToggle">🌙</button>
+    </div>
+  </header>
+
+  <!-- Product Grid -->
+  <main>
+    <div class="product-grid" id="productGrid">
+      <!-- Products will be injected from JS -->
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImage" src="" alt="">
+      <h2 id="modalTitle"></h2>
+      <p id="modalCategory"></p>
+      <p id="modalDescription"></p>
+      <p class="price" id="modalPrice"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
